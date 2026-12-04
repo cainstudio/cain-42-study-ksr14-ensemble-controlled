@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr14-ensemble-controlled-2026-12-01",
+  "seal": "OMEGA-000001610",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:59:36Z",
+  "sealed_merkle_root": "87a23c58cd54320bd55a359b30dc6370496d47d2ef4c39af1adf2891c33d7b44",
+  "root_matches": true,
+  "study_verdict": "SUPPORTED"
+ }
+]

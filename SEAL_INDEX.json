@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr14-ensemble-controlled-2026-12-01": {
+   "seal_label": "OMEGA-000001610",
+   "seal_number": 1610,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "87a23c58cd54320bd55a359b30dc6370496d47d2ef4c39af1adf2891c33d7b44",
+   "verifier": "verify_ksr14_offline.py: exit 0 \u00b7 {\"ok\": true, \"errors\": [], \"H2\": 0.1926, \"H2_ci\": [0.17174564588202385, 0.21345400689575394], \"H3\": 0.234321, \"H4\": 0.239258}",
+   "ip_flagged": 0,
+   "decision_id": "fd_04fe294988a04eb1b1f0c0fd",
+   "sealed_at": "2026-12-01T21:59:36Z",
+   "bundle": "https://clawx.click/evidence/ksr14-ensemble-controlled-2026-12-01/"
+  }
+ }
+}
